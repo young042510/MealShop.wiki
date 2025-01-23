@@ -1,20 +1,18 @@
 
 <details>
   <summary><h3>개요</h3></summary>
-   <ul>
-      <li><a href="/">MealShop</a></li>
-   </ul>
+   Mealshop
 </details>
 <details>
   <summary><h3>API 명세</h3></summary>
   <ul>
-      <li><a href="/">MealShop</a></li>
+      <li><a href=""></a></li>
    </ul>
 </details>
 <details>
   <summary><h3>ERD</h3></summary>
   <ul>
-      <li><a href="/"></a></li>
+      <li><a href=""></a></li>
    </ul>
 </details>
 <details>
