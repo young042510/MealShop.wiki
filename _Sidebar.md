@@ -1,4 +1,3 @@
-## HOME
 <details>
   <summary>개요</summary>
   
