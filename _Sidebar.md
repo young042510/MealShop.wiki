@@ -1,9 +1,30 @@
-# F-Market
 
-## 01 개요
-
-에프마켓은 G사 온라인 이커머스 서비스를 기본 토대로 하는 판매와 구매가 가능한 이커머스 플랫폼입니다.
-
-구매자들은 `장바구니/주문/결제/주문내역 확인` 등의 기본적인 기능을 제공하며
-판매자들은 `상품등록/판매관리/재고관리`등의 판매 관련 기능들을 이용할 수 있습니다
+<details>
+  <summary><h3>개요</h3></summary>
+   <ul>
+      <li><a href="/">MealShop</a></li>
+   </ul>
+</details>
+<details>
+  <summary><h3>API 명세</h3></summary>
+  <ul>
+      <li><a href="/">MealShop</a></li>
+   </ul>
+</details>
+<details>
+  <summary><h3>ERD</h3></summary>
+  <ul>
+      <li><a href="/"></a></li>
+   </ul>
+</details>
+<details>
+  <summary><h3>Mock up</h3></summary>
+  
+  여기에 숨기거나 펼칠 내용을 입력하세요.
+</details>
+<details>
+  <summary><h3>기능명세</h3></summary>
+  
+  여기에 숨기거나 펼칠 내용을 입력하세요.
+</details>
 
